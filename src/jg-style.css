@@ -1,0 +1,9 @@
+.jg-container {
+    padding: 1rem 4rem;
+}
+
+.jg-full-screen{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(164, 196, 196);
+}
